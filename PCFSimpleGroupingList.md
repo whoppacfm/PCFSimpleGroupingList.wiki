@@ -10,7 +10,7 @@
 ![image](https://user-images.githubusercontent.com/13801775/180956508-f6424e17-23c6-455f-a30e-4f761528a2af.png)
 
 
-## Edit and Show Related Features
+## "Edit" and "Show Related" Features
 
 ![image](https://user-images.githubusercontent.com/13801775/180955826-11044430-bd2a-4422-a95e-b31512be5047.png)
 
